@@ -14,6 +14,10 @@ public class Calculadora {
     /* TODO: resta — Día 1
      * Implementá resta(a, b) justo debajo de este comentario. */
 
+    public static int resta(int a, int b){
+        return a-b;
+    }
+
     /* TODO: multiplicacion — Día 2
      * Implementá multiplicacion(a, b) justo debajo de este comentario. */
 
@@ -23,7 +27,7 @@ public class Calculadora {
 
     public static void main(String[] args) {
         System.out.println("suma(2, 3) = " + suma(2, 3) + "   (esperado: 5)");
-
+        System.out.println("resta(7, 4) = " + resta(7, 4) + "   (esperado: 3)");
         /* Cuando implementes una función, descomentá su línea de acá abajo. */
         // System.out.println("resta(5, 3) = " + resta(5, 3) + "   (esperado: 2)");
         // System.out.println("multiplicacion(4, 3) = " + multiplicacion(4, 3) + "   (esperado: 12)");
